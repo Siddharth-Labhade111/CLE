@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="cle-week05-model" name="NYC Taxi Star Schema">
+    <mxGraphModel dx="1100" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="NYC Yellow Taxi — Star Schema" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=24;" vertex="1" parent="1">
+          <mxGeometry x="55" y="20" width="950.0" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="date" value="dim_date" style="swimlane;html=1;startSize=43.699999999999996;horizontal=1;rounded=0;collapsible=0;fillColor=#E0E8F0;swimlaneFillColor=#FFFFFF;strokeColor=#465363;fontColor=#000000;fontStyle=1;fontSize=18;align=center;" vertex="1" parent="1">
+          <mxGeometry x="55.0" y="95.0" width="269.8" height="226.09999999999997" as="geometry" />
+        </mxCell>
+        <mxCell id="date_0" value="PK  date_key" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="date">
+          <mxGeometry x="0" y="43.699999999999996" width="269.8" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="date_1" value="day_of_month" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="date">
+          <mxGeometry x="0" y="74.1" width="269.8" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="date_2" value="month_number" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="date">
+          <mxGeometry x="0" y="104.5" width="269.8" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="date_3" value="month_name" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="date">
+          <mxGeometry x="0" y="134.89999999999998" width="269.8" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="date_4" value="year_number" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="date">
+          <mxGeometry x="0" y="165.29999999999998" width="269.8" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="date_5" value="day_name" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="date">
+          <mxGeometry x="0" y="195.7" width="269.8" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="vendor" value="dim_vendor" style="swimlane;html=1;startSize=43.699999999999996;horizontal=1;rounded=0;collapsible=0;fillColor=#E0E8F0;swimlaneFillColor=#FFFFFF;strokeColor=#465363;fontColor=#000000;fontStyle=1;fontSize=18;align=center;" vertex="1" parent="1">
+          <mxGeometry x="55.0" y="543.4" width="269.8" height="104.5" as="geometry" />
+        </mxCell>
+        <mxCell id="vendor_0" value="PK  vendor_id" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="vendor">
+          <mxGeometry x="0" y="43.699999999999996" width="269.8" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="vendor_1" value="vendor_name" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="vendor">
+          <mxGeometry x="0" y="74.1" width="269.8" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact" value="fact_trips" style="swimlane;html=1;startSize=43.699999999999996;horizontal=1;rounded=0;collapsible=0;fillColor=#243852;swimlaneFillColor=#FFFFFF;strokeColor=#465363;fontColor=#FFFFFF;fontStyle=1;fontSize=18;align=center;" vertex="1" parent="1">
+          <mxGeometry x="389.4" y="220.39999999999998" width="300.2" height="408.49999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_0" value="PK  trip_id" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="43.699999999999996" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_1" value="FK  date_key" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="74.1" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_2" value="FK  vendor_id" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="104.5" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_3" value="FK  pickup_zone_key" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="134.89999999999998" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_4" value="FK  dropoff_zone_key" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="165.29999999999998" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_5" value="pickup_datetime" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="195.7" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_6" value="dropoff_datetime" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="226.09999999999997" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_7" value="passenger_count" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="256.5" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_8" value="trip_distance" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="286.9" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_9" value="fare_amount" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="317.29999999999995" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_10" value="tip_amount" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="347.7" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="fact_11" value="total_amount" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="fact">
+          <mxGeometry x="0" y="378.09999999999997" width="300.2" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="zone" value="dim_zone" style="swimlane;html=1;startSize=43.699999999999996;horizontal=1;rounded=0;collapsible=0;fillColor=#E0E8F0;swimlaneFillColor=#FFFFFF;strokeColor=#465363;fontColor=#000000;fontStyle=1;fontSize=18;align=center;" vertex="1" parent="1">
+          <mxGeometry x="754.1999999999999" y="235.6" width="250.79999999999998" height="286.9" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_0" value="PK  zone_key" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="zone">
+          <mxGeometry x="0" y="43.699999999999996" width="250.79999999999998" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_1" value="location_id" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="zone">
+          <mxGeometry x="0" y="74.1" width="250.79999999999998" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_2" value="borough" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="zone">
+          <mxGeometry x="0" y="104.5" width="250.79999999999998" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_3" value="zone" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="zone">
+          <mxGeometry x="0" y="134.89999999999998" width="250.79999999999998" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_4" value="service_zone" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="zone">
+          <mxGeometry x="0" y="165.29999999999998" width="250.79999999999998" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_5" value="effective_from" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="zone">
+          <mxGeometry x="0" y="195.7" width="250.79999999999998" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_6" value="effective_to" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="zone">
+          <mxGeometry x="0" y="226.09999999999997" width="250.79999999999998" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_7" value="is_current" style="text;html=1;strokeColor=none;fillColor=none;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=10;fontSize=15;whiteSpace=wrap;" vertex="1" parent="zone">
+          <mxGeometry x="0" y="256.5" width="250.79999999999998" height="30.4" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;strokeColor=#465363;strokeWidth=1.6;exitX=1;exitY=0.6890756302521008;entryX=0;entryY=0.2186046511627907;fontSize=13;" edge="1" parent="1" source="date" target="fact">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="357.09999999999997" y="250.79999999999998" />
+              <mxPoint x="357.09999999999997" y="309.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;strokeColor=#465363;strokeWidth=1.6;exitX=1;exitY=0.6363636363636364;entryX=0;entryY=0.2930232558139535;fontSize=13;" edge="1" parent="1" source="vendor" target="fact">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="357.09999999999997" y="609.9" />
+              <mxPoint x="357.09999999999997" y="340.1" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;strokeColor=#465363;strokeWidth=1.6;exitX=0;exitY=0.2052980132450331;entryX=1;entryY=0.3674418604651163;fontSize=13;" edge="1" parent="1" source="zone" target="fact">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="721.9" y="294.5" />
+              <mxPoint x="721.9" y="370.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;strokeColor=#465363;strokeWidth=1.6;exitX=0;exitY=0.7880794701986755;entryX=1;entryY=0.4418604651162791;fontSize=13;" edge="1" parent="1" source="zone" target="fact">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="721.9" y="461.7" />
+              <mxPoint x="721.9" y="400.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" value="Grain: one row per loaded taxi trip. PK = primary key; FK = foreign key. All relationships are 1:N. dim_zone supplies pickup and drop-off roles." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="55" y="690" width="950.0" height="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
